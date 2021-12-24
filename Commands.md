@@ -2,6 +2,8 @@ To work with commands, there are 6 decorators in total, all explained below.
 
 > Please be aware, that if you setup a middleware, all auth decorators can still be used with these commands.
 
+> As standard, the translation library is also automatically included, so you can call on translation if required for your project.
+
 <br>
 
 ## Class Decorators
