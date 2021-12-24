@@ -1,1 +1,1 @@
-[Home](wiki/Home) | [Turbo Engine](https://github.com/Symbux/Turbo) | [GitHub](https://github.com/Symbux/Turbo-Plugin-Discord) | [NPM](https://www.npmjs.com/org/@symbux/turbo-plugin-discord)
+[Home](wiki/Home) | [Turbo Engine](https://github.com/Symbux/Turbo) | [GitHub](https://github.com/Symbux/Turbo-Discord) | [NPM](https://www.npmjs.com/org/@symbux/turbo-discord)
