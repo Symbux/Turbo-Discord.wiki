@@ -3,7 +3,6 @@
 * [Configuration](Configuration)
 * [Creating Commands](Commands)
 * [Middleware Setup](Middleware)
-* [Decorators](Decorators)
 * [Built-In Helpers](Helpers)
 * [Promise Queue](Queue)
 * [Command Sessions](Sessions)
