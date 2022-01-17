@@ -16,6 +16,7 @@ Below is the explanation for all settings available with an example.
 |--------|-------------|:--------:|
 | `bot.*` | All bot related settings, only use if you need a bot. | ❌ |
 | `bot.token` | This is the token taken from the discord bot page. | ✔️ |
+| `bot.intents` | The intents section allows you to launch your bot with the intention of accessing certain data, turbo-discord re-exports the intents data from discord.js, and from there you can decide on the data you need, we would say to be aware of what intents you define, as some bots may cross issues if certain options are not defined. | ❌ |
 | `bot.activities` | This is an array of activities that the bot will cycle through based on the interval, default: 5 mins. | ❌ |
 | `bot.interval` | This is the interval in seconds for the bot to update the activity. | ❌ |
 | `oauth.*` | This is the oAuth2 settings, only setup if you are going to use SSO. | ❌ |
@@ -33,10 +34,16 @@ Below is the explanation for all settings available with an example.
 ### Example
 
 ```typescript
+import DiscordPlugin, { Intents } from '@symbux/turbo-discord';
+
 engine.use(new DiscordPlugin({
 	bot: {
 		token: String(process.env.BOT_TOKEN),
 		interval: 5,
+		intents: [
+			Intents.FLAGS.GUILDS,
+			Intents.FLAGS.GUILD_MEMBERS,
+		],
 		activities: [
 			{ type: 'WATCHING', text: 'the server.' },
 			{ type: 'WATCHING', text: 'the economy.' },
