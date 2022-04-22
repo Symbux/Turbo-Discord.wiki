@@ -2,6 +2,8 @@
 
 * [Configuration](Configuration)
 * [Creating Commands](Commands)
+* [Adding Autocomplete](Autocomplete)
+* [Adding Context Menu](ContextMenus)
 * [Middleware Setup](Middleware)
 * [Built-In Helpers](Helpers)
 * [Promise Queue](Queue)
