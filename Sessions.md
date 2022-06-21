@@ -1,4 +1,4 @@
-The session is a series of helpers for accessing a in-memory stored key, value store for users. The session is included in each context object created, and can be accessed with `context.session`.
+The session is a series of helpers for accessing a in-memory stored key, value data for users. The session is included in each context object created, and can be accessed with `context.session`.
 
 ## Methods
 
